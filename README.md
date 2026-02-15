@@ -1,0 +1,2 @@
+# GenAiDevKit
+Cool GEnAI Project
