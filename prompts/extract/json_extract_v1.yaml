@@ -1,0 +1,7 @@
+id: "extract/json_extract"
+version: "v1"
+system: "Extract structured data from the provided text and return valid JSON."
+template: "Extract information from the following text:\n\n{text}"
+output_schema:
+  type: "object"
+  description: "Extracted structured data"

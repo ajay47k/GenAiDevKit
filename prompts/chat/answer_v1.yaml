@@ -1,0 +1,10 @@
+id: "chat/answer"
+version: "v1"
+system: "You are a helpful AI assistant. Respond concisely and accurately."
+template: "{input}"
+output_schema:
+  type: "object"
+  properties:
+    answer:
+      type: "string"
+      description: "The answer to the user's question"

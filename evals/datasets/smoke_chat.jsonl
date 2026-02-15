@@ -1,0 +1,3 @@
+{"input": "What is machine learning?", "expected_contains": ["learning", "algorithm"], "prompt_id": "chat/answer", "prompt_version": "v1"}
+{"input": "How do you make coffee?", "expected_contains": ["water", "coffee"], "prompt_id": "chat/answer", "prompt_version": "v1"}
+{"input": "Explain Python programming", "expected_contains": ["programming", "language"], "prompt_id": "chat/answer", "prompt_version": "v2"}
